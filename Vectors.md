@@ -16,6 +16,9 @@ var vector = BETA.vector(3, -4); // {x: 3, y: -4}
 
 #### BETA.v(x, y)
 Alias for `BETA.vector`.
+```js
+var vector = BETA.v(3, -4); // {x: 3, y: -4}
+```
 
 #### BETA.vCopy(v)
 Copies a vector's *x* and *y* components into a new vector.
