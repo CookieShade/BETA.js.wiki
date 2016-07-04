@@ -29,7 +29,7 @@ var color = BETA.rgb(200, 150, 100); // Color {r: 200, g: 150, b: 100, a: 1} => 
 ```
 
 #### BETA.hsla(hue, saturation, lightness, alpha)
-Constructs an RGB color from HSL color coordinates, with an additional alpha channel.
+Constructs an RGB color from [HSL color coordinates](https://en.wikipedia.org/wiki/HSL_and_HSV), with an additional alpha channel.
 `hue` is an angle in degrees,
 `saturation` and `lightness` are percentages [0, 100],
 `alpha` is a number in [0, 1]
@@ -46,7 +46,7 @@ var color = BETA.hsl(300, 100, 50); // Color {r: 255, g: 0, b: 255, a: 1} => "rg
 ```
 
 #### BETA.hsva(hue, saturation, value, alpha)
-Constructs an RGB color from HSV color coordinates, with an additional alpha channel.
+Constructs an RGB color from [HSV color coordinates](https://en.wikipedia.org/wiki/HSL_and_HSV), with an additional alpha channel.
 `hue` is an angle in degrees,
 `saturation` and `value` are percentages [0, 100],
 `alpha` is a number in [0, 1]
@@ -63,7 +63,7 @@ var color = BETA.hsv(300, 100, 50); // Color {r: 128, g: 0, b: 128, a: 1} => "rg
 ```
 
 #### BETA.hwba(hue, whiteness, blackness, alpha)
-Constructs an RGB color from HWB color coordinates, with an additional alpha channel.
+Constructs an RGB color from [HWB color coordinates](https://en.wikipedia.org/wiki/HWB_color_model), with an additional alpha channel.
 `hue` is an angle in degrees,
 `whiteness` and `blackness` are percentages [0, 100],
 `alpha` is a number in [0, 1]
