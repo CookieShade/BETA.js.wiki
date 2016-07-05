@@ -9,14 +9,14 @@ A modern browser, with support for:
 - etc.
 
 ### Usage
-1. Download the library, or have it hosted on the internet
+- Download the library, or have it hosted on the internet
 
-2. Include the library by adding this line to your HTML file:
+- Include the library by adding this line to your HTML file:
 ```html
 <script src="path/to/BETA.js"></script>
 ```
 
-3. The `BETA` namespace is now defined and ready to be used!
+- The `BETA` namespace is now defined and ready to be used!
 
 It is not recommended to link directly to the GitHub repository, as it may change at any time, breaking your code.
 
