@@ -11,7 +11,10 @@ A modern browser, with support for:
 ### Usage
 1. Download the library, or have it hosted on the internet
 
-2. Include the library by adding this line to your HTML file: `<script src="path/to/BETA.js"></script>`
+2. Include the library by adding this line to your HTML file:
+```html
+<script src="path/to/BETA.js"></script>
+```
 
 3. The `BETA` namespace is now defined and ready to be used!
 
