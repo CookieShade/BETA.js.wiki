@@ -10,11 +10,21 @@ var image = BETA.loadImage("https://www.example.com/image.png");
 ```
 
 #### BETA.doOnImgLoad(callback)
-Calls a functions when all images fetched via `BETA.loadImage()` have fully loaded, and can be safely used. Any images loaded via other means are not considered.
+Calls a functions when all images fetched via `BETA.loadImage()` have fully loaded, and can be safely used. Any images loaded via other means are ignored.
 
 ```js
-var image = BETA.loadImage("https://www.example.com/image.png");
-var image = BETA.loadImage("https://www.example.com/image.png");
+var renderer = BETA.getRenderer("myCanvas");
+
+var image1 = BETA.loadImage("https://www.example.com/image1.png");
+var image2 = BETA.loadImage("image2.png");
+var image3 = BETA.loadImage("file:///C:/Users/username/Downloads/image3.png");
+
+BETA.doOnImgLoad(function ()
+{
+    renderer.drawImage(image1, {x: 0, y: 0})
+    renderer.drawImage(image2, {x: 200, y: 300})
+    renderer.drawImage(image3, {x: 0, y: 800});
+});
 ```
 
 **Caution** Overriding the `onload` events of a image fetched via `BETA.loadImage()` may cause this function to behave unexpectedly.
