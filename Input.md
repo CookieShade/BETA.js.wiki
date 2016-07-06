@@ -1,4 +1,4 @@
-## Input
+## Input handling
 *not yet written*
 
 #### BETA.initInput()
