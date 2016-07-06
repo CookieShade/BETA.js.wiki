@@ -1,4 +1,4 @@
-## Colors
+## Colors in BETA.js
 A BETA.js color object is created by any of the color functions described below.
 A color object contains color in [RGBA format](https://en.wikipedia.org/wiki/RGBA_color_space), and has four data properties:
 
