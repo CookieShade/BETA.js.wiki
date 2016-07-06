@@ -1,4 +1,4 @@
-## Images
+## Image handling
 BETA.js provides a few functions to help with loading and handling images. An image is stored as an [HTMLImageElement](https://developer.mozilla.org/en/docs/Web/API/HTMLImageElement), and are mostly used in BETA.js for rendering images using `renderer.drawImage()`.
 
 #### BETA.loadImage(url)
