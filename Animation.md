@@ -1,4 +1,4 @@
-## Animation
+## The animation system
 When displaying an animation, it is necessary to render multiple frames in quick succession. BETA.js provides a simple API for this purpose.
 
 Although the API currently supports multiple separate animations running simultaneosly, it is currently not recommended to do so, as it might cause animations to run at significantly lower frame rates. Instead, it is recommended that multiple animations are combined into one call to `BETA.animate`.
