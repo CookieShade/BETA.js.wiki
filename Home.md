@@ -1,4 +1,5 @@
 # BETA.js docs
+Please note, these documentation pages are *not finished!* Changes can and will be made, and shouldn't be relied on completely yet! Also, I'm sorry if the organization is a bit poor, it's being worked on!
 
 ### Requirements
 A modern browser, with support for:
