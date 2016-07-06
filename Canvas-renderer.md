@@ -1,4 +1,4 @@
-## Canvas renderer
+## The canvas renderer interface
 
 A BETA.js canvas renderer object is essentially a more convenient wrapper for an [HTMLCanvasElement](https://developer.mozilla.org/en/docs/Web/API/HTMLCanvasElement), with access to extra data properties and, most importantly, many functions for rendering on the canvas.
 
