@@ -19,7 +19,7 @@ A modern browser, with support for:
 
 - The `BETA` namespace is now defined and ready to be used!
 
-It is not recommended to link directly to the GitHub repository, as it may change at any time, breaking your code.
+It is not recommended to link directly to the GitHub repository, as it may change at any time, breaking your code. It is possible, however, to link to a specific version of the library on GitHub by following [this GitHub Help article](https://help.github.com/articles/getting-permanent-links-to-files/)
 
 ### Credits
 - Mikael Tylmad and Pontus Walck for creating [advanced.js](https://github.com/datorklubben/Spelprogrammering-med-JavaScript-och-Canvas), the primary inspiration for this library
