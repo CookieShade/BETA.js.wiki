@@ -1,5 +1,5 @@
 # BETA.js docs
-Please note, these documentation pages are *not finished!* Changes can and will be made, and shouldn't be relied on completely yet! Also, I'm sorry if the organization is a bit poor, it's being worked on!
+Please note, these documentation pages are *not finished!* Changes can and will be made, and shouldn't be relied on completely yet! Actually, that applies to the entire library, so watch out. If you encounter any issues about either the library or documentation, feel free to [open a GitHub Issue](https://github.com/CookieShade/BETA.js/issues/new).
 
 ### Requirements
 A modern browser, with support for:
