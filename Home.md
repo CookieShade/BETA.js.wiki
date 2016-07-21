@@ -10,7 +10,7 @@ A modern browser, with support for:
 - etc.
 
 Tested to work on Chrome 51 and Firefox 47.  
-*Should* also work on:
+*Should* also work on:  
 Chrome 24+  
 Firefox 23+  
 Internet Explorer 10+
