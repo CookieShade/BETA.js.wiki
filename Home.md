@@ -13,7 +13,7 @@ Tested to work on Chrome 51 and Firefox 47.
 *Should* also work on:  
 Chrome 24+  
 Firefox 23+  
-Internet Explorer 10+
+Internet Explorer 10+  
 Opera 15+  
 Safari 6.1+
 
