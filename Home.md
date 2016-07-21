@@ -2,14 +2,9 @@
 Please note, these documentation pages are *not finished!* Changes can and will be made, and shouldn't be relied on completely yet! Actually, that applies to the entire library, so watch out. If you encounter any issues about either the library or documentation, feel free to [open a GitHub Issue](https://github.com/CookieShade/BETA.js/issues/new).
 
 ### Requirements
-A modern browser, with support for:
-- `requestAnimationFrame()`
-- `Object.create()`
-- `Element#getBoundingClientRect()`
-- `<canvas>` element
-- etc.
+A relatively modern browser, although no cutting-edge features are used.  
+Tested to work on Chrome 51 and Firefox 47.
 
-Tested to work on Chrome 51 and Firefox 47.  
 *Should* also work on:  
 - Chrome 24+  
 - Firefox 23+  
