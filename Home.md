@@ -22,7 +22,11 @@ Tested to work on Chrome 51 and Firefox 47.
 
 - The `BETA` namespace is now defined and ready to be used!
 
-It is not recommended to link directly to the GitHub repository, as it may change at any time, breaking your code. It is possible, however, to link to a specific version of the library on GitHub by following [this GitHub Help article](https://help.github.com/articles/getting-permanent-links-to-files/)
+The library is already hosted on `sudonet.net`, which should be a good enough host for any reasonable use case.  
+[`https://sudonet.net/beta/latest/beta.js`](https://sudonet.net/beta/latest/beta.js) hosts the latest library release, continually updating with each new release.  
+`https://sudonet.net/beta/[version]/beta.js` hosts a specific version of the library, like [`v1.0`](https://sudonet.net/beta/v1.0/beta.js).
+
+It is not recommended to link directly to the GitHub repository, as it may change at any time, breaking your code. It is possible, however, to link to a specific version of the library on GitHub by following [this GitHub Help article](https://help.github.com/articles/getting-permanent-links-to-files/).
 
 ### Credits
 - Mikael Tylmad and Pontus Walck for creating [advanced.js](https://github.com/datorklubben/Spelprogrammering-med-JavaScript-och-Canvas), the primary inspiration for this library
