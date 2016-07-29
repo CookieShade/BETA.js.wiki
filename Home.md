@@ -31,4 +31,6 @@ It is not recommended to link directly to the GitHub repository, as it may chang
 ### Credits
 - Mikael Tylmad and Pontus Walck for creating [advanced.js](https://github.com/datorklubben/Spelprogrammering-med-JavaScript-och-Canvas), the primary inspiration for this library
 
+- [Joar Classon](https://www.joarc.se/) for hosting the library on `sudonet.net`
+
 - Alvy Ray Smith for conversions from the [HSV](http://alvyray.com/Papers/CG/hsv2rgb.htm) and [HWB](http://alvyray.com/Papers/CG/hwb2rgb.htm) color formats to normal RGB
